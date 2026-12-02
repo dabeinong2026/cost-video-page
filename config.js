@@ -24,7 +24,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/01.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/01.mp4'
     },
     {
       id: '02',
@@ -32,7 +32,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/02.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/02.mp4'
     },
     {
       id: '03',
@@ -40,7 +40,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/03.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/03.mp4'
     },
     {
       id: '04',
@@ -48,7 +48,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/04.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/04.mp4'
     },
     {
       id: '05',
@@ -56,7 +56,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/05.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/05.mp4'
     },
     {
       id: '06',
@@ -64,7 +64,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/06.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/06.mp4'
     },
     {
       id: '07',
@@ -72,7 +72,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/07.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/07.mp4'
     },
     {
       id: '08',
@@ -80,7 +80,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/08.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/08.mp4'
     },
     {
       id: '09',
@@ -88,7 +88,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/09.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/09.mp4'
     },
     {
       id: '10',
@@ -96,7 +96,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/10.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/10.mp4'
     },
     {
       id: '11',
@@ -104,7 +104,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/11.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/11.mp4'
     },
     {
       id: '12',
@@ -112,7 +112,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/12.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/12.mp4'
     },
     {
       id: '13',
@@ -120,7 +120,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/13.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/13.mp4'
     },
     {
       id: '14',
@@ -128,7 +128,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/14.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/14.mp4'
     },
     {
       id: '15',
@@ -136,7 +136,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/15.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/15.mp4'
     },
     {
       id: '16',
@@ -144,7 +144,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/16.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/16.mp4'
     },
     {
       id: '17',
@@ -152,7 +152,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/17.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/17.mp4'
     },
     {
       id: '18',
@@ -160,7 +160,7 @@ window.APP_CONFIG = {
       desc: '成本通基础操作演示',
       duration: '',
       cover: '',
-      url: 'https://raw.githubusercontent.com/dabeinong2026/-cost-video/main/18.mp4'
+      url: 'https://dabeinong2026.github.io/cost-video-page/18.mp4'
     }
   ]
 };
