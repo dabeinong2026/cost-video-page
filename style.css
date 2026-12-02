@@ -306,3 +306,35 @@ html, body {
 @media (min-width: 640px) {
   .gate-wrap { padding-top: 16vh; }
 }
+
+/* ---------- 微信浏览器提示 ---------- */
+.wechat-tip {
+  position: relative;
+  z-index: 50;
+  background: #FFF7ED;
+  border-bottom: 1px solid #FED7AA;
+  padding: 16px 20px 18px;
+  color: #9A3412;
+}
+.wechat-tip[hidden] { display: none; }
+.wechat-tip-arrow {
+  position: absolute;
+  top: 0;
+  right: 24px;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid #EA580C;
+}
+.wechat-tip-body strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.wechat-tip-body p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #C2410C;
+}
