@@ -20,6 +20,7 @@
     listEmpty: document.getElementById('listEmpty'),
     backBtn: document.getElementById('backBtn'),
     videoPlayer: document.getElementById('videoPlayer'),
+    playerFrame: document.getElementById('playerFrame'),
     playerTitle: document.getElementById('playerTitle'),
     playerDesc: document.getElementById('playerDesc'),
     playerError: document.getElementById('playerError')
@@ -29,13 +30,6 @@
   document.getElementById('subtitle').textContent = CFG.subtitle || '请输入提取码观看操作视频';
   document.getElementById('codeHint').textContent = (CFG.codeHint || '提取码联系管理员获取') + '（' + (CFG.rememberDays || 7) + ' 天内有效）';
   document.title = CFG.brandName || '操作视频中心';
-
-  // 微信内置浏览器检测：提示用外部浏览器打开（github.io 视频在微信内受限）
-  var ua = navigator.userAgent.toLowerCase();
-  if (ua.indexOf('micromessenger') !== -1) {
-    var tip = document.getElementById('wechatTip');
-    if (tip) tip.hidden = false;
-  }
 
   function show(view) {
     [els.gate, els.list, els.player].forEach(function (v) { v.classList.remove('active'); });
@@ -99,21 +93,34 @@
     els.videoPlayer.pause();
     els.videoPlayer.removeAttribute('src');
     els.videoPlayer.load();
+    els.playerFrame.removeAttribute('src');
+    els.playerFrame.hidden = true;
+    els.videoPlayer.hidden = false;
   }
 
   function openPlayer(video) {
     els.playerTitle.textContent = video.title;
     els.playerDesc.textContent = video.desc || '';
     els.playerError.hidden = true;
+    stopPlayback();
     show(els.player);
 
-    var url = String(video.url || '');
-    if (!url || url.indexOf('REPLACE_WITH') === 0) {
-      showPlayerError('请先在 config.js 里把视频地址换成你自己的视频直链');
+    // B站视频：iframe 嵌入播放
+    var bvid = String(video.bvid || '');
+    if (bvid.indexOf('BV') === 0) {
+      if (bvid === 'BV_PLEASE_REPLACE' || bvid.length < 10) {
+        showPlayerError('请先在 config.js 里把这个视频的 BV 号换成你自己的（上传 B站 后地址栏 BV 开头那串）');
+        return;
+      }
+      var page = video.page || 1;
+      els.playerFrame.src = 'https://player.bilibili.com/player.html?bvid=' +
+        encodeURIComponent(bvid) + '&page=' + page +
+        '&high_quality=1&danmaku=0&autoplay=0';
+      els.playerFrame.hidden = false;
+      els.videoPlayer.hidden = true;
       return;
     }
-    els.videoPlayer.src = url;
-    els.videoPlayer.load();
+    showPlayerError('该视频未配置 BV 号，请联系管理员');
   }
 
   function showPlayerError(msg) {
