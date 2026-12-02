@@ -30,6 +30,13 @@
   document.getElementById('codeHint').textContent = (CFG.codeHint || '提取码联系管理员获取') + '（' + (CFG.rememberDays || 7) + ' 天内有效）';
   document.title = CFG.brandName || '操作视频中心';
 
+  // 微信内置浏览器检测：提示用外部浏览器打开（github.io 视频在微信内受限）
+  var ua = navigator.userAgent.toLowerCase();
+  if (ua.indexOf('micromessenger') !== -1) {
+    var tip = document.getElementById('wechatTip');
+    if (tip) tip.hidden = false;
+  }
+
   function show(view) {
     [els.gate, els.list, els.player].forEach(function (v) { v.classList.remove('active'); });
     view.classList.add('active');
